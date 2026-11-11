@@ -1,0 +1,13 @@
+{
+  "name": "fluxo-api",
+  "private": true,
+  "dependencies": {
+    "@fluxo/api-contract": "workspace:*"
+  },
+  "scripts": {
+    "dev": "cd ../.. && cargo run --manifest-path apps/api/Cargo.toml",
+    "build": "cd ../.. && cargo build --manifest-path apps/api/Cargo.toml",
+    "check": "cd ../.. && cargo check --manifest-path apps/api/Cargo.toml",
+    "openapi": "cd ../.. && cargo run --locked --quiet --manifest-path apps/api/Cargo.toml -- --export-openapi > apps/api/openapi.json"
+  }
+}

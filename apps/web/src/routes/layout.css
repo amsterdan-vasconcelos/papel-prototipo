@@ -1,0 +1,17 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn-svelte/tailwind.css';
+@import '@fontsource-variable/inter';
+@import './theme.css';
+@import './theme-map.css';
+@import '../lib/features/document/presentation/slash-command-menu.css';
+@import '../lib/features/document/presentation/document-colors.css';
+
+@custom-variant dark (&:is(.dark *));
+body { margin: 0; min-width: 320px; }
+
+@layer base {
+	* { @apply border-border outline-ring/50; }
+	body { @apply bg-background text-foreground; }
+	html { @apply font-sans; }
+}

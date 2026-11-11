@@ -1,0 +1,18 @@
+{
+  "name": "fluxo",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.34.7",
+  "scripts": {
+    "dev": "turbo run dev --parallel",
+    "dev:web": "turbo run dev --filter=fluxo-web-svelte",
+    "dev:api": "turbo run dev --filter=fluxo-api",
+    "build": "pnpm generate:api-types && turbo run build",
+    "check": "pnpm generate:api-types && turbo run check",
+    "generate:api-types": "pnpm --filter fluxo-api openapi && pnpm exec openapi-typescript apps/api/openapi.json -o apps/web/src/lib/api/generated.ts"
+  },
+  "devDependencies": {
+    "openapi-typescript": "^7.13.0",
+    "turbo": "^2.5.0"
+  }
+}

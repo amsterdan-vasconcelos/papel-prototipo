@@ -1,0 +1,9 @@
+**/target/
+/data/
+**/node_modules/
+/apps/web/.svelte-kit/
+/apps/web/build/
+.turbo/
+.env
+.env.*
+!.env.example

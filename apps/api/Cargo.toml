@@ -1,0 +1,25 @@
+[package]
+name = "planilha-api"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[dependencies]
+async-trait = "0.1"
+anyhow = "1"
+dotenvy = "0.15.7"
+api-contract = { path = "../../packages/api-contract" }
+axum = "0.8"
+form_urlencoded = "1.2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "net"] }
+thiserror = "2"
+tower-http = { version = "0.6", features = ["cors"] }
+turso = "0.8.3"
+argon2 = "0.5.3"
+rand_core = { version = "0.6", features = ["getrandom"] }
+sha2 = "0.10"
+uuid = { version = "1", features = ["v4"] }
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+utoipa = { version = "6", features = ["axum_extras"] }

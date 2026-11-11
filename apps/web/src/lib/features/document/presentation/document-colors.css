@@ -1,0 +1,58 @@
+:root {
+	--doc-text-gray: #59636f;
+	--doc-text-brown: #92400e;
+	--doc-text-orange: #c2410c;
+	--doc-text-yellow: #a16207;
+	--doc-text-green: #15803d;
+	--doc-text-blue: #2563eb;
+	--doc-text-purple: #7e22ce;
+	--doc-text-magenta: #a21caf;
+	--doc-text-red: #b91c1c;
+	--doc-background-gray: #f3f4f6;
+	--doc-background-brown: #fef3c7;
+	--doc-background-orange: #ffedd5;
+	--doc-background-yellow: #fef9c3;
+	--doc-background-green: #d1fae5;
+	--doc-background-blue: #dbeafe;
+	--doc-background-purple: #e9d5ff;
+	--doc-background-pink: #fce7f3;
+	--doc-background-red: #fecaca;
+}
+.dark {
+	--doc-text-gray: #b9c0ca;
+	--doc-text-brown: #e7aa7a;
+	--doc-text-orange: #fdba74;
+	--doc-text-yellow: #fde047;
+	--doc-text-green: #86efac;
+	--doc-text-blue: #93c5fd;
+	--doc-text-purple: #d8b4fe;
+	--doc-text-magenta: #f0abfc;
+	--doc-text-red: #fca5a5;
+	--doc-background-gray: #374151;
+	--doc-background-brown: #5c4030;
+	--doc-background-orange: #69391e;
+	--doc-background-yellow: #5b4b18;
+	--doc-background-green: #1c503b;
+	--doc-background-blue: #243f68;
+	--doc-background-purple: #51366b;
+	--doc-background-pink: #6a344f;
+	--doc-background-red: #693333;
+}
+.markdown-content .doc-text-gray, .ProseMirror span[style*="#9ca3af"], .ProseMirror span[style*="rgb(156, 163, 175)"] { color: var(--doc-text-gray) !important; }
+.markdown-content .doc-text-brown, .ProseMirror span[style*="#92400e"], .ProseMirror span[style*="rgb(146, 64, 14)"] { color: var(--doc-text-brown) !important; }
+.markdown-content .doc-text-orange, .ProseMirror span[style*="#ea580c"], .ProseMirror span[style*="rgb(234, 88, 12)"] { color: var(--doc-text-orange) !important; }
+.markdown-content .doc-text-yellow, .ProseMirror span[style*="#ca8a04"], .ProseMirror span[style*="rgb(202, 138, 4)"] { color: var(--doc-text-yellow) !important; }
+.markdown-content .doc-text-green, .ProseMirror span[style*="#16a34a"], .ProseMirror span[style*="rgb(22, 163, 74)"] { color: var(--doc-text-green) !important; }
+.markdown-content .doc-text-blue, .ProseMirror span[style*="#2563eb"], .ProseMirror span[style*="rgb(37, 99, 235)"] { color: var(--doc-text-blue) !important; }
+.markdown-content .doc-text-purple, .ProseMirror span[style*="#9333ea"], .ProseMirror span[style*="rgb(147, 51, 234)"] { color: var(--doc-text-purple) !important; }
+.markdown-content .doc-text-magenta, .ProseMirror span[style*="#c026d3"], .ProseMirror span[style*="rgb(192, 38, 211)"] { color: var(--doc-text-magenta) !important; }
+.markdown-content .doc-text-red, .ProseMirror span[style*="#dc2626"], .ProseMirror span[style*="rgb(220, 38, 38)"] { color: var(--doc-text-red) !important; }
+.markdown-content .doc-background-gray, .ProseMirror span[style*="#f3f4f6"], .ProseMirror span[style*="rgb(243, 244, 246)"] { background-color: var(--doc-background-gray) !important; }
+.markdown-content .doc-background-brown, .ProseMirror span[style*="#fef3c7"], .ProseMirror span[style*="rgb(254, 243, 199)"] { background-color: var(--doc-background-brown) !important; }
+.markdown-content .doc-background-orange, .ProseMirror span[style*="#ffedd5"], .ProseMirror span[style*="rgb(255, 237, 213)"] { background-color: var(--doc-background-orange) !important; }
+.markdown-content .doc-background-yellow, .ProseMirror span[style*="#fef9c3"], .ProseMirror span[style*="rgb(254, 249, 195)"] { background-color: var(--doc-background-yellow) !important; }
+.markdown-content .doc-background-green, .ProseMirror span[style*="#d1fae5"], .ProseMirror span[style*="rgb(209, 250, 229)"] { background-color: var(--doc-background-green) !important; }
+.markdown-content .doc-background-blue, .ProseMirror span[style*="#dbeafe"], .ProseMirror span[style*="rgb(219, 234, 254)"] { background-color: var(--doc-background-blue) !important; }
+.markdown-content .doc-background-purple, .ProseMirror span[style*="#e9d5ff"], .ProseMirror span[style*="rgb(233, 213, 255)"] { background-color: var(--doc-background-purple) !important; }
+.markdown-content .doc-background-pink, .ProseMirror span[style*="#fce7f3"], .ProseMirror span[style*="rgb(252, 231, 243)"] { background-color: var(--doc-background-pink) !important; }
+.markdown-content .doc-background-red, .ProseMirror span[style*="#fecaca"], .ProseMirror span[style*="rgb(254, 202, 202)"] { background-color: var(--doc-background-red) !important; }

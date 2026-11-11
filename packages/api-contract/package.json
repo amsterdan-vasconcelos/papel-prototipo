@@ -1,0 +1,8 @@
+{
+  "name": "@fluxo/api-contract",
+  "private": true,
+  "scripts": {
+    "build": "cd ../.. && cargo build --manifest-path packages/api-contract/Cargo.toml",
+    "check": "cd ../.. && cargo check --manifest-path packages/api-contract/Cargo.toml"
+  }
+}
